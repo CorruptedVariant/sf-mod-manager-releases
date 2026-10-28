@@ -1,4 +1,4 @@
-# Tavern Client Mod Manager
+# Mod Forge Manager
 
 > **Beta:** actively being worked on, and updates are frequent. The app tells you when a new version is out and can install it for you.
 
